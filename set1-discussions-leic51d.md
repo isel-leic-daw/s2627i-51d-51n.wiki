@@ -1,4 +1,4 @@
-# Discussion calendar for the first exercise set
+# Discussion calendar for the first exercise set - LEIC51D
 
 ## Wednesday 2026-10-07
 
