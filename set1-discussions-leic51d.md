@@ -5,10 +5,10 @@
 * 11:00-11:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-6 52603 52604 52744
 * 11:30-12:00 - available, edit with repo URI and student numbers
 * 12:00-12:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-2.git   51616, 50548
-* 12:30-13:00 - available, edit with repo URI and student numbers
+* 12:30-13:00 - 52691, 52767, 52759 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-5.git
 * 13:30-14:00 - 52326, 52487, 52506 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-1
 * 14:00-14:30 - available, edit with repo URI and student numbers
-* 14:30-15:00 - 52691, 52767, 52759 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-5.git
+* 14:30-15:00 - available, edit with repo URI and student numbers
 * 15:00-15:30 - 52529, 52796, 52721 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-7.git
 
 ## Friday 2026-10-09
