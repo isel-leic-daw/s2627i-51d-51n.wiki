@@ -1,0 +1,18 @@
+# Discussion calendar for the first exercise set - LEIC51N
+
+## Wednesday 2026-10-07
+
+* 19:00-19:30 - available, edit with repo URI and student numbers
+* 19:30-20:00 - available, edit with repo URI and student numbers
+* 20:00-20:30 - available, edit with repo URI and student numbers
+* 20:30-21:00 - available, edit with repo URI and student numbers
+
+## Friday 2026-10-09
+
+* 19:00-19:30 - available, edit with repo URI and student numbers
+* 19:30-20:00 - available, edit with repo URI and student numbers
+* 20:00-20:30 - available, edit with repo URI and student numbers
+* 20:30-21:00 - available, edit with repo URI and student numbers
+* 21:00-21:30 - available, edit with repo URI and student numbers
+
+
