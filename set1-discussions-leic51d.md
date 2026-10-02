@@ -2,7 +2,7 @@
 
 ## Wednesday 2026-10-07
 
-* 11:00-11:30 - available, edit with repo URI and student numbers
+* 11:00-11:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-6 52603 52604 52744
 * 11:30-12:00 - available, edit with repo URI and student numbers
 * 12:00-12:30 - available, edit with repo URI and student numbers
 * 12:30-13:00 - available, edit with repo URI and student numbers
