@@ -14,7 +14,7 @@
 ## Friday 2026-10-09
 
 * 11:00-11:30 - 52588, 52470
-* 11:30-12:00 - available, edit with repo URI and student numbers
+* 11:30-12:00 - 52764, 51822
 * 12:00-12:30 - available, edit with repo URI and student numbers
 * 12:30-13:00 - available, edit with repo URI and student numbers
 
