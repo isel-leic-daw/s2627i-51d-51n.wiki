@@ -9,7 +9,7 @@
 * 13:30-14:00 - available, edit with repo URI and student numbers
 * 14:00-14:30 - available, edit with repo URI and student numbers
 * 14:30-15:00 - available, edit with repo URI and student numbers
-* 15:00-15:30 - available, edit with repo URI and student numbers
+* 15:00-15:30 - 52326, 52487, 52506 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-1
 
 ## Friday 2026-10-09
 
