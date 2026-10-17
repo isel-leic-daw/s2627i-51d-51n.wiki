@@ -26,7 +26,7 @@
 
 * 18:15-18:45 - available, edit with repo URL and student numbers
 * 21:00-21:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-10 36834, 44811, 44799
-* 21:30-22:00 - available, edit with repo URL and student numbers
+* 21:30-22:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-6
 * 22:00-22:30 - available, edit with repo URL and student numbers
 
 
