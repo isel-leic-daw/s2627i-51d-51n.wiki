@@ -27,4 +27,4 @@
 * 16:00-16:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-8 
 52588, 52470, 53164
 * 16:30-17:00 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-3.git 51403, 51806
-* 17:00-17:30 - available, edit with repo URL and student numbers
+* 17:00-17:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-14 53127
