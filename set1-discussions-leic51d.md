@@ -24,6 +24,6 @@
 * 14:30-15:00 - available, edit with repo URL and student numbers
 * 15:00-15:30 - available, edit with repo URL and student numbers
 * 15:30-16:00 - available, edit with repo URL and student numbers
-* 16:00-16:30 - 52588
+* 16:00-16:30 - 52588, 52470
 * 16:30-17:00 - 51403, 51806
 * 17:00-17:30 - available, edit with repo URL and student numbers
