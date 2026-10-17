@@ -22,6 +22,8 @@
 ## Wednesday 2026-10-21
 
 * 14:30-15:00 - available, edit with repo URL and student numbers
-* 14:30-15:00 - available, edit with repo URL and student numbers
-* 14:30-15:00 - available, edit with repo URL and student numbers
-* 14:30-15:00 - available, edit with repo URL and student numbers
+* 15:00-15:30 - available, edit with repo URL and student numbers
+* 15:30-16:00 - available, edit with repo URL and student numbers
+* 16:00-16:30 - available, edit with repo URL and student numbers
+* 16:30-17:00 - available, edit with repo URL and student numbers
+* 17:00-17:30 - available, edit with repo URL and student numbers
