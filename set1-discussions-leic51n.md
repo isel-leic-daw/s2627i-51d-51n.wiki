@@ -19,7 +19,7 @@
 ## Wednesday 2026-10-21
 
 * 18:15-18:45 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-3 49413,48053,46377
-* 21:00-21:30 - available, edit with repo URL and student numbers
+* 21:00-21:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-6
 * 21:30-22:00 - available, edit with repo URL and student numbers
 
 ## Friday 2026-10-23
