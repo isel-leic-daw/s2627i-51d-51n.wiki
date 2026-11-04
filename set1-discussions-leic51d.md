@@ -15,7 +15,7 @@
 
 * 11:00-11:30 - available, edit with repository URL and student numbers
 * 11:30-12:00 - available, edit with repository URL and student numbers
-* 12:00-12:30 - 51403, edit with repository URL and student numbers
+* 12:00-12:30 - 51403, [edit with repository URL and student numbers](https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-3)
 * 12:30-13:00 - (https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-13) 56062
 
 # Discussion calendar for the first exercise set - LEIC51D
