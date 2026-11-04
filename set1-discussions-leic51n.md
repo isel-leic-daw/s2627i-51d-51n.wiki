@@ -12,7 +12,7 @@
 * 19:00-19:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-1 | 52197, 52367
 * 19:30-20:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-5, 47076
 * 20:00-20:30 -  https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-3 49413,48053,46377
-* 20:00-20:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-10 36834, 44811, 44799
+* 20:30-21:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-10 36834, 44811, 44799
 * 21:00-21:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-6, 49214, 50462,50483
 * 21:30-22:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-8 | 50451, 50474
 * 22:00-22:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-9, 50519, 50527
