@@ -16,7 +16,7 @@
 * 11:00-11:30 - 52529, 52796, 52721 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-7.git
 * 11:30-12:00 - 52764, 51822
 * 12:00-12:30 - 51403, https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-3, 51403, 51806
-* 12:30-13:00 - available, edit with repository URL and student numbers
+* 12:30-13:00 - 52588
 
 # Discussion calendar for the first exercise set - LEIC51D
 
