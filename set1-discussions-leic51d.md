@@ -1,3 +1,23 @@
+# Discussion calendar for the second exercise set - LEIC51D
+
+## Wednesday 2026-11-11
+
+* 11:00-11:30 - available, edit with repository URL and student numbers
+* 11:30-12:00 - available, edit with repository URL and student numbers
+* 12:00-12:30 - available, edit with repository URL and student numbers
+* 12:30-13:00 - available, edit with repository URL and student numbers
+* 14:30-15:00 - available, edit with repository URL and student numbers
+* 15:00-15:30 - available, edit with repository URL and student numbers
+* 15:30-16:00 - available, edit with repository URL and student numbers
+* 16:00-16:30 - available, edit with repository URL and student numbers
+
+## Friday 2026-11-13
+
+* 11:00-11:30 - available, edit with repository URL and student numbers
+* 11:30-12:00 - available, edit with repository URL and student numbers
+* 12:00-12:30 - available, edit with repository URL and student numbers
+* 12:30-13:00 - available, edit with repository URL and student numbers
+
 # Discussion calendar for the first exercise set - LEIC51D
 
 ## Wednesday 2026-10-07
