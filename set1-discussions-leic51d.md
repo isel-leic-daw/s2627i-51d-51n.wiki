@@ -3,9 +3,9 @@
 ## Wednesday 2026-11-11
 
 * 11:00-11:30 - available, edit with repository URL and student numbers
-* 11:30-12:00 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-6 52603 52604 52744
+* 11:30-12:00 - available, edit with repository URL and student numbers
 * 12:00-12:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-13 56062
-* 12:30-13:00 - available, edit with repository URL and student numbers
+* 12:30-13:00 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-6 52603 52604 52744
 * 14:30-15:00 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-9 51672 52079
 * 15:00-15:30 - available, edit with repository URL and student numbers
 * 15:30-16:00 - 52326, 52487 ,52506 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-1
