@@ -12,10 +12,11 @@
 
 ## Wednesday 2026-11-18
 
-* 19:00-19:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-2  |  48084, 23602
-* 19:30-20:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-10 36834, 44811, 44799
-* 20:00-20:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-4 35394, 41900, 48420
-* 20:30-21:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-7 | 50499, 44018, 31440
+- 19:00-19:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-2  |  48084, 23602
+- 19:30-20:00 - available, edit with repository URL and student numbers
+- 20:00-20:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-4 35394, 41900, 48420
+- 20:30-21:00 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-7 | 50499, 44018, 31440
+- 21:00-21:30 - https://github.com/isel-leic-daw/daw-2026-51n-daw-2026-51n-group-10 36834, 44811, 44799
 
 # Discussion calendar for the first exercise set - LEIC51N
 
