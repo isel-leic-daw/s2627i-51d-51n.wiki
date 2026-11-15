@@ -18,6 +18,7 @@ https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-2.git 51616,505
 * 15:00-15:30 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-11 52880 52808 52867
 * 15:30-16:00 - 52326, 52487 ,52506 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-1
 * 16:00-16:30 - 52491, 52492, 52837 - https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-4
+* 16:30-17:00 - 53127, https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-3.git
 
 # Discussion calendar for the first exercise set - LEIC51D
 
