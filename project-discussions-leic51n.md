@@ -1,0 +1,21 @@
+# Discussion calendar for the final project - LEIC51N
+
+## Wednesday 2026-12-16
+
+* 19:00-20:00 - available, edit with group repo URL and student numbers.
+* 20:00-21:00 - available, edit with group repo URL and student numbers.
+
+
+## Friday 2026-12-18
+
+* 19:00-20:00 - available, edit with group repo URL and student numbers.
+* 20:00-21:00 - available, edit with group repo URL and student numbers.
+* 21:00-22:00 - available, edit with group repo URL and student numbers.
+
+## Saturday 2026-12-19
+
+* 10:00-11:00 - available, edit with group repo URL and student numbers.
+* 11:00-12:00 - available, edit with group repo URL and student numbers.
+* 12:00-13:00 - available, edit with group repo URL and student numbers.
+* 14:00-15:00 - available, edit with group repo URL and student numbers.
+* 15:00-16:00 - available, edit with group repo URL and student numbers.
