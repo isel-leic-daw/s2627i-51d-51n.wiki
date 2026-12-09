@@ -14,7 +14,7 @@
 * 11:00-12:00 - available, edit with group repo URL and student numbers.
 * 12:00-13:00 - available, edit with group repo URL and student numbers.
 * 14:30-15:30 - available, edit with group repo URL and student numbers.
-* 15:30-16:30 - available, edit with group repo URL and student numbers.
+* 15:30-16:30 - 51403, edit with group repo URL and student numbers.
 * 16:30-17:30 - available, edit with group repo URL and student numbers.
 * 17:30-18:30 - available, edit with group repo URL and student numbers.
 
