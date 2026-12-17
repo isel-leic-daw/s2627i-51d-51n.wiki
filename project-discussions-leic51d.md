@@ -14,7 +14,7 @@
 * 10:00-11:00 - 52675, 52814 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-12
 * 11:00-12:00 - 52764,51822 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-10
 * 12:00-13:00 - 52326, 52506, 52487 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-1.git
-* 14:30-15:30 - 52796, 52529, 52721 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-7.git
+* 14:30-15:30 - 
 * 15:30-16:30 - 51403, 51806, 53127 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-3.git
 * 16:30-17:30 - 52604, 52603, 52744 https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-6.git
 * 17:30-18:30 - 52691, 52767, https://github.com/isel-leic-daw/daw-2026-51d-daw-2026-51d-group-5.git
